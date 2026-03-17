@@ -1,0 +1,10 @@
+{
+  "source": "ticket",
+  "requester": "customer@acme.io",
+  "subject": "How to reset notification preferences",
+  "content": "Can you share how to reset notification preferences in the dashboard?",
+  "labels": ["support", "self-service"],
+  "metadata": {
+    "plan": "growth"
+  }
+}

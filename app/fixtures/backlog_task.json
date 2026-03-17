@@ -1,0 +1,10 @@
+{
+  "source": "task",
+  "requester": "pm@acme.io",
+  "subject": "Backlog grooming for duplicate onboarding tasks",
+  "content": "Review duplicate onboarding subtasks and assign the correct queue priority for the next sprint.",
+  "labels": ["backlog", "ops"],
+  "metadata": {
+    "sprint": "2026-W12"
+  }
+}

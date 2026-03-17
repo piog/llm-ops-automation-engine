@@ -1,0 +1,11 @@
+{
+  "source": "email",
+  "requester": "ops@acme.io",
+  "subject": "VPN access blocked for finance team",
+  "content": "Three finance users lost access after the SSO rollout. Need help before payroll closes.",
+  "labels": ["access", "finance"],
+  "metadata": {
+    "department": "finance",
+    "region": "eu-central"
+  }
+}
